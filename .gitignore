@@ -1,0 +1,18 @@
+# Ignore the Python virtual environment folder
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+overflow_case_closer.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
